@@ -1,0 +1,1 @@
+web: chainlit run front_end_agents.py --host 0.0.0.0 --port $PORT
